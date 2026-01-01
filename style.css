@@ -1,0 +1,44 @@
+body {
+    background-color: #e6f2e6; 
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: #b3e6c0;
+}
+
+.navbar a {
+    color: #1a5d3a; 
+    font-weight: 600;
+    margin-right: 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #4caf50;
+    text-decoration: none;
+}
+
+#projekti {
+    background-color: #a8fec7; 
+    text-align: center;
+}
+
+#omeni {
+    background-color: #cce6cc; 
+    text-align: center;
+    justify-content: center;
+
+}
+#vi{
+    background-color: #98ff98; 
+    text-align: center;
+
+
+
+}
+
+h1, h2 {
+    color: #8feeb8; 
+}

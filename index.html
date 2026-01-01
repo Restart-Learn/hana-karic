@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Hana CV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
+
+    <style>
+    
+        body {
+            background-color: #bef0dd;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+        }
+
+        .navbar {
+            background-color: #9de7c9;
+        }
+        .navbar a {
+            color: #29bca3;
+            font-weight: 600;
+            margin-right: 20px;
+            transition: color 0.3s ease;
+        }
+        .navbar a:hover {
+            color: #055507;
+            text-decoration: none;
+        }
+
+    
+        section {
+            padding: 60px 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        #projekti {
+            background-color: #defade;
+            text-align: center;
+        }
+
+        #vi {
+            background-color: #defade;
+              padding: 60px 20px; 
+              width: 500px;
+              height: auto;
+        }
+        #vi label {
+    display: block;
+    text-align: left;
+    font-weight: 500;}
+        #omeni{
+            background-color: #defade;
+            text-align: center;     
+        }
+    
+        h1 {
+            font-size: 150px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #2f7a4f;
+        }
+        h2 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #2f7a4f;
+        }
+        h5{
+                 font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #2f7a4f;
+
+        }
+
+        input, textarea {
+            width: 100%;
+            max-width: 400px;
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        
+        @media(max-width: 768px){
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+            .navbar a {
+                margin-right: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg">
+    <a class="nav-link" href="#projekti">Projekti</a>
+    <a class="nav-link" href="#vi">Kontakt</a>
+    <a class="nav-link" href="#omeni">O meni</a>
+</nav>
+
+<main class="container">
+
+    
+    <section id="projekti">
+        <h1>Hana Karić</h1>
+        <p>CV. OvdJe možete vidjeti moje projekte i kontakt informacije.</p>
+        
+    </section>
+
+
+    <section id="omeni">
+        <h2>O meni</h2>
+        <hr>    
+
+        <p>Kontakt broj: <u><b>061 347 016</b></u></p>
+        <p>E-mail: <u><b>hana.karic2009@gmail.com</b></u></p>
+        <p>Instagram: <u><b>hana.karic_</b></u></p>
+        <p>Facebook:<u><b>Hana Karic</b></u></p>
+    </section>
+      <section id="vi">
+        <h5>Vase informacije</h5>
+        <hr>
+
+    
+    <form>
+            <div class="form-group">
+                <label for="ime">Ime i prezime:</label>
+                <input type="text" id="ime" class="form-control" placeholder="Ime i prezime">
+            </div>
+            <div class="form-group">
+                <label for="telefon">Kontakt telefon:</label>
+                <input type="text" id="telefon" class="form-control" placeholder="Kontakt telefon">
+            </div>
+            <div class="form form-group">
+                <label for="E-mail">E-mail:</label>
+                <input type="text" id="E-mail" class="form-control" placeholder=" Upišite vaš E-mail">
+
+            </div>
+            <div class="form-group">
+                <label for="poruka">Poruka:</label>
+                <textarea id="poruka" rows="4" class="form-control" placeholder="Vaša ideja"></textarea>
+            </div>
+        </form>
+    </section>
+
+</main>
+
+</body>
+</html>
